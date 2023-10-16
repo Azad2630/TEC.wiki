@@ -1,4 +1,4 @@
-h1 alle fag 
+alle fag 
 * Clientsideprogrammering
 * Computerteknologi
 * Databaseprogrammering
