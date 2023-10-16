@@ -1,6 +1,6 @@
 # alle fag 
 * Clientsideprogrammering
-Computerteknologi
+* Computerteknologi
 Databaseprogrammering
 Grundlæggende programmering
 Objektorienteret programmering
