@@ -1,5 +1,5 @@
 # alle fag 
-Clientsideprogrammering
+* Clientsideprogrammering
 Computerteknologi
 Databaseprogrammering
 Grundlæggende programmering
