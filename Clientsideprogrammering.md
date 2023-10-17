@@ -14,6 +14,9 @@ Lærlingen kan anvende HTML formularer.
 * Lærlingen kan anvende Box modellen.
 Lærlingen kan anvende Box modellen.
 
+**Hvad jeg har lært**
+
+
 **opgaver**
 
 vi skal lave det sammen som på billedet
