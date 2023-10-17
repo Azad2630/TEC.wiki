@@ -20,6 +20,8 @@ Lærlingen kan anvende Box modellen.
 
 **opgaver**
 
+min opgave
+
 vi skal lave det sammen som på billedet
 
 ![div 1](https://github.com/Azad2630/TEC/assets/107842920/75b02a95-b94a-4553-886e-ea1605842312)
