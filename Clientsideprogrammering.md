@@ -28,4 +28,6 @@ vi skal lave det sammen som på billedet
 
 **final opgave**
 
+min opgave https://github.com/Azad2630/TEC/tree/main/opgave%202
+
 ![layout](https://github.com/Azad2630/TEC/assets/107842920/835a5640-1acd-4dec-a72d-e50e1df2148d)
