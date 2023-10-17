@@ -6,7 +6,9 @@
 * Eleven kan konfigurere en arbejdsstation eller server med en hardware RAID controller.
 
 **Hvad jeg har lært**
-* 
+* installere hyper v på windos 11 home 
+* lært om hyper v setup
+* docker desktop
 
 **final opgave**
 
