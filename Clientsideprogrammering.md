@@ -15,6 +15,9 @@ Lærlingen kan anvende HTML formularer.
 Lærlingen kan anvende Box modellen.
 
 **opgaver**
-![1x1](https://github.com/Azad2630/TEC/assets/107842920/0633cb9d-b49b-4c87-a805-fcd41c340b87)
+vi skal lave det sammen som på billedet
+![div 1](https://github.com/Azad2630/TEC/assets/107842920/75b02a95-b94a-4553-886e-ea1605842312)
+![div 2](https://github.com/Azad2630/TEC/assets/107842920/874b1f97-139b-42e1-aced-99d65f84b865)
+![div 3](https://github.com/Azad2630/TEC/assets/107842920/37f25c9e-3060-43d7-b7e6-a912fcd3195d)
 
 **final opgave**
