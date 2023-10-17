@@ -27,3 +27,5 @@ vi skal lave det sammen som på billedet
 ![div 3](https://github.com/Azad2630/TEC/assets/107842920/37f25c9e-3060-43d7-b7e6-a912fcd3195d)
 
 **final opgave**
+
+![layout](https://github.com/Azad2630/TEC/assets/107842920/835a5640-1acd-4dec-a72d-e50e1df2148d)
