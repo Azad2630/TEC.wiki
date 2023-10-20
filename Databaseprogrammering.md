@@ -9,6 +9,9 @@
 * Eleven kan oprette og slette en database.
 * Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
+**opgave**
+
+
 
 **final opgave**
 
