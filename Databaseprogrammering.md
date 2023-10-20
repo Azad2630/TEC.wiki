@@ -18,3 +18,5 @@
 
 https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/SQLQuery2.sql
 
+
+https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/Udklip.PNG
