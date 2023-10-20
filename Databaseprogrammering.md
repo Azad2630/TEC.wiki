@@ -1,5 +1,3 @@
-## s
-
 **Målpind**
 
 * Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.
