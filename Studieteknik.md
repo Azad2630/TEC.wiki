@@ -5,7 +5,20 @@
 * Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en erhvervsuddannelse, og omsætte disse til korte foredrag, essays og/eller artikler
 
 **opgave** 
+dag 1: 
 
+https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag1.pdf
 
+dag 2:
+
+https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag2.pdf
+
+dag 3:
+
+https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag3.pdf
+
+dag 4: 
+
+https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag4.pdf
 
 **final opgave**
