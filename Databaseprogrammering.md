@@ -9,6 +9,8 @@
 * Eleven kan oprette og slette en database.
 * Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
+**beskrivelse**
+
 **Hvad jeg har lært**
 * nye ord
 * lært om database
