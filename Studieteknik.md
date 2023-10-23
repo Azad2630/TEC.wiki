@@ -10,7 +10,7 @@ dag 1: den første opgave var at lave et wiki på github
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag1.pdf
 
-dag 2: vi har Selvstændig arbejdsdag til at lave en fræmlægglse til dag 3
+dag 2: vi har Selvstændig arbejdsdag til at lave en fræmlægglse til dag 3 (jeg i step 3 og 4)
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag2.pdf
 
