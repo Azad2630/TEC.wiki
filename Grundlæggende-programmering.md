@@ -16,8 +16,9 @@
 
 
 **opgave**
+vi har lavet et kryds og bolle spil i fællesskab
 
-
+og vi har også lavet sænke slagskibe i fællesskab
 
 **final opgave**
 
