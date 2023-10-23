@@ -11,6 +11,8 @@
 * Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 * Eleven kan implementere abstrakte klasser og metoder.
 
+**beskrivelse**
+
 **Hvad jeg har lært**
 * lært om klasser
 * lært om hvordan man kan forbind i en folder
