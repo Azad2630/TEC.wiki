@@ -18,7 +18,7 @@ dag 3: vi skulle fræmlægge og efter skulle vi skriv en rapport
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag3.pdf
 
-dag 4: 
+dag 4: vi skulle lave en use case, wireframe og mockup til vores wiki
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag4.pdf
 
