@@ -23,6 +23,7 @@ vi har lavet et kryds og bolle spil i fællesskab
 
 og vi har også lavet sænke slagskibe i fællesskab
 
+link til de små opgaver: https://github.com/Azad2630/TEC-H1/tree/main/Grundl%C3%A6ggende%20programmering
 **final opgave**
 
 i denne opgave skulle vi lave et program med køretøj. personer og dyre lyd
