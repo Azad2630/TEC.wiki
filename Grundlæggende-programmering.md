@@ -10,6 +10,7 @@
 * Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.
 * Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
+**beskrivelse**
 
 **Hvad jeg har lært**
 * lært om tilføjere lyd og få den til at virke
