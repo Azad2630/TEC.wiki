@@ -11,6 +11,8 @@
 
 **beskrivelse**
 
+vi startede med at snakke om sql om hvordan det fungere og hvordan man skal starte derefter fik vi opgaver om sql så fik vi en stor opgave som vi skulle aflever
+
 **Hvad jeg har lært**
 * nye ord
 * lært om database
