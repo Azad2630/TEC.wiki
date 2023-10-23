@@ -12,7 +12,7 @@
 
 
 **Hvad jeg har lært**
-
+* lært om tilføjere lyd og få den til at virke
 
 
 **opgave**
