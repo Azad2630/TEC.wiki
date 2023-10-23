@@ -12,6 +12,7 @@
 
 **beskrivelse**
 
+i denne fag havde vi 2 uger hvor vi lavede mange små opgaver og også lavet sammen med læreren og det stor opgave som vi skal aflever 
 **Hvad jeg har lært**
 * lært om tilføjere lyd og få den til at virke
 * lært om mere om metoder
