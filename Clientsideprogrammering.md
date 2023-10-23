@@ -15,6 +15,7 @@ Lærlingen kan anvende HTML formularer.
 Lærlingen kan anvende Box modellen.
 
 **beskrivelse**
+
 de to første dag snakkede vi om html og css derefter lavede vi opgaver med html og css som vi skulle aflever på en uge den sidste opgave er at lave et hjemmeside med html og css
 
 **Hvad jeg har lært**
