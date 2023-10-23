@@ -16,7 +16,7 @@ Lærlingen kan anvende Box modellen.
 
 **beskrivelse**
 
-de to første dag snakkede vi om html og css derefter lavede vi opgaver med html og css som vi skulle aflever på en uge den sidste opgave er at lave et hjemmeside med html og css
+de to første dag snakkede vi om html og css derefter lavede vi opgaver om nogle billeder og lave præcis det samme i html og css som vi skulle aflever på en uge den sidste opgave er at lave et hjemmeside med html og css
 
 **Hvad jeg har lært**
 * jeg har lært hvordan man skal start 
