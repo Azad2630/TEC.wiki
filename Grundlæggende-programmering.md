@@ -17,6 +17,8 @@ Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.
 * Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
+**Hvad jeg har lært**
+
 **opgave**
 
 
