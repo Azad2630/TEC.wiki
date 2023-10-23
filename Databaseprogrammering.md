@@ -20,6 +20,8 @@ vi startede med at snakke om sql om hvordan det fungere og hvordan man skal star
 
 **opgave**
 
+der var nogle krav til denne opgave som lave 2 bruger, select og lave database
+
 https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/SQLQuery2.sql
 
 
