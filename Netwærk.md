@@ -1,6 +1,6 @@
 **målpind**
 
-Lærlingen kan opsætte et netværk med forskellige servere, og kombinere disse via en website.
+* Lærlingen kan opsætte et netværk med forskellige servere, og kombinere disse via en website.
 * Lærlingen kan sætte et netværk op med 3, eller flere LAN.
 * Lærlingen kan opsætte og konfigurere routere og switche, med statisk routing og NAT.
 * Lærlingen kan installere og konfigurere en FTP server.
