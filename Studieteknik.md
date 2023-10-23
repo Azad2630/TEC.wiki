@@ -8,7 +8,7 @@
 * lart om github wiki
 * lært om use case, wireframe og mockup
 * lært nye ord i wiki
-* lært om Projects
+* lært om Projects i github
 
 **opgave** 
 
