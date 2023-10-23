@@ -23,3 +23,5 @@ dag 4:
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag4.pdf
 
 **final opgave**
+
+link: https://github.com/Azad2630/studieteknik/wiki
