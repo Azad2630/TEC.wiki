@@ -11,13 +11,11 @@
 
 **opgave**
 
-![1](https://github.com/Azad2630/TEC-H1/assets/107842920/c37ab499-bb7f-4877-af47-2dcb0b070dd5)
-
-![2](https://github.com/Azad2630/TEC-H1/assets/107842920/a1d59cf2-2acd-4603-b882-4431a31e9c9a)
-
-**final opgave**
-
 https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/SQLQuery2.sql
 
 
 https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/Udklip.PNG
+
+![1](https://github.com/Azad2630/TEC-H1/assets/107842920/c37ab499-bb7f-4877-af47-2dcb0b070dd5)
+
+![2](https://github.com/Azad2630/TEC-H1/assets/107842920/a1d59cf2-2acd-4603-b882-4431a31e9c9a)
