@@ -19,7 +19,11 @@ https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/Ba
 
 https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/Bed-mmelse-case-master
 
+vi skulle lave et program med fil og actor
+
 https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/film-og-actors-opgave-master
+
+vi skulle lave et kopi af spotify
 
 https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/spotify-master
 
