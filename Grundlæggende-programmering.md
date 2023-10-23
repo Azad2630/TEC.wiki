@@ -13,9 +13,10 @@
 
 **Hvad jeg har lært**
 * lært om tilføjere lyd og få den til at virke
-
+* lært om mere om metoder
 
 **opgave**
+
 vi har lavet et kryds og bolle spil i fællesskab
 
 og vi har også lavet sænke slagskibe i fællesskab
