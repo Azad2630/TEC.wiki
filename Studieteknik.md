@@ -24,4 +24,6 @@ https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag4.pdf
 
 **final opgave**
 
-link: https://github.com/Azad2630/studieteknik/wiki
+link til wiki: https://github.com/Azad2630/studieteknik/wiki
+
+link til fræmlægglse: https://docs.google.com/presentation/d/1e5BKMksUPKwlHNInPNa6nSgY8Ur3ObtkZsFvCJqbDMM/edit#slide=id.g35f391192_00
