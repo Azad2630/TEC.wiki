@@ -7,6 +7,7 @@
 **Hvad jeg har lært**
 * lart om github wiki
 * lært om use case, wireframe og mockup
+* lært nye ord i wiki
 
 **opgave** 
 
