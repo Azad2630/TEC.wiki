@@ -20,7 +20,7 @@ de to første dag snakkede vi om html og css derefter lavede vi opgaver om nogle
 
 **Hvad jeg har lært**
 * jeg har lært hvordan man skal start 
-* nye reference typer
+* nye ord typer
 
 **opgaver**
 
