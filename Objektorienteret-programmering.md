@@ -12,6 +12,8 @@
 * Eleven kan implementere abstrakte klasser og metoder.
 
 **Hvad jeg har lært**
+* lært om klasser
+* lært om hvordan man kan forbind i en folder
 
 **opgave**
 
