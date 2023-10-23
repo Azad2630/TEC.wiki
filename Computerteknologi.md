@@ -6,6 +6,7 @@
 * Eleven kan konfigurere en arbejdsstation eller server med en hardware RAID controller.
 
 **beskrivelse**
+
 i denne fag har vi fået hjemmearbejde i hele ugen vi selv skulle prøve at lave destktop docker og lave hyper-v på vores computer og aflever en video (max 10 min) eller word 
 
 **Hvad jeg har lært**
