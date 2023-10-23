@@ -22,6 +22,6 @@ og vi har også lavet sænke slagskibe i fællesskab
 
 **final opgave**
 
-i denne opgave skulle vi lave et program med køretøj. lærer og elev og dyre lyd
+i denne opgave skulle vi lave et program med køretøj. personer og dyre lyd
 
 https://github.com/Azad2630/TEC-H1/tree/main/Grundl%C3%A6ggende%20programmering/opgavek-rt-j2-master
