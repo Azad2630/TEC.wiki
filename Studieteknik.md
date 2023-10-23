@@ -14,7 +14,7 @@ dag 2: vi har Selvstændig arbejdsdag til at lave en fræmlægglse til dag 3 (je
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag2.pdf
 
-dag 3:
+dag 3: vi skulle fræmlægge og efter skulle vi skriv en rapport
 
 https://github.com/Azad2630/TEC-H1/blob/main/Studieteknik/Dag3.pdf
 
