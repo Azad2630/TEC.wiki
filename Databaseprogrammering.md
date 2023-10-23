@@ -9,6 +9,11 @@
 * Eleven kan oprette og slette en database.
 * Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
+**Hvad jeg har lært**
+* nye ord
+* lært om database
+* lært om hvordan man kan skrive det hele i en query
+
 **opgave**
 
 https://github.com/Azad2630/TEC-H1/blob/main/Databaseprogrammering/SQLQuery2.sql
