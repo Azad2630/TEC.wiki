@@ -15,6 +15,13 @@
 
 **opgave**
 
+https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/BackendApp-master
+
+https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/Bed-mmelse-case-master
+
+https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/film-og-actors-opgave-master
+
+https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/spotify-master
 
 
 **final opgave**
