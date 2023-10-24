@@ -13,6 +13,8 @@
 
 **beskrivelse**
 
+vi lavede masser af opgaver 
+
 **Hvad jeg har lært**
 * lært om klasser
 * lært om hvordan man kan forbind i en folder
