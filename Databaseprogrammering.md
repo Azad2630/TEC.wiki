@@ -9,7 +9,7 @@
 * Eleven kan oprette og slette en database.
 * Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Databaseprogrammering handler om at oprette administrere og udveksle data i softwareapplikationer ved hjælp af databaser det involverer SQL-forespørgsler og brug af programmeringssprog til at arbejde med databaser hvilket er afgørende for mange former for applikationsudvikling
 
