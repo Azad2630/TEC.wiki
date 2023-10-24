@@ -13,7 +13,7 @@
 
 **beskrivelse**
 
-vi lavede masser af opgaver 
+Objektorienteret programmering (OOP) er en programmeringsparadigme, hvor software designes ved at opdele det i objekter, der indeholder data og funktionalitet. Dette gør koden mere struktureret og genanvendelig ved at udnytte koncepter som klasser
 
 **Hvad jeg har lært**
 * lært om klasser
