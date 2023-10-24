@@ -11,7 +11,7 @@
 * Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 * Eleven kan implementere abstrakte klasser og metoder.
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Objektorienteret programmering (OOP) er en programmeringsparadigme hvor software designes ved at opdele det i objekter der indeholder data og funktionalitet dette gør koden mere struktureret og genanvendelig ved at udnytte koncepter som klasser
 
