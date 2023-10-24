@@ -5,7 +5,7 @@
 * Eleven kan tilgå og udføre konfigurationsændringer på virtualiseringsplatforme.
 * Eleven kan konfigurere en arbejdsstation eller server med en hardware RAID controller.
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Computerteknologi dækker over alle tekniske aspekter af computere og deres anvendelser dette omfatter både hardwarekomponenter som processorer hukommelse og lagringsenheder samt software som operativsystemer og applikationer computerteknologi omfatter også netværksinfrastruktur sikkerhed databaser programmering og udvikling af software den spiller en central rolle i dagligdagen forretningsverdenen og videnskaben ved at muliggøre dataanalyse kommunikation og automatisering 
 
