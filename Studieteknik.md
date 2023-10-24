@@ -6,6 +6,8 @@
 
 **beskrivelse**
 
+Studieteknik refererer til de strategier, metoder og vaner, som en person bruger for at lære og huske information mere effektivt. Det omfatter organisatoriske færdigheder, notetagning, tidsstyring og teknikker som at opdele læring i mindre bidder. Målet med studieteknik er at forbedre forståelse, hukommelse og indlæringsevne for at opnå bedre akademiske resultater.
+
 **Hvad jeg har lært**
 * lart om github wiki
 * lært om use case, wireframe og mockup
