@@ -11,7 +11,7 @@
 
 **beskrivelse**
 
-vi startede med at snakke om sql om hvordan det fungere og hvordan man skal starte derefter fik vi opgaver om sql så fik vi en stor opgave som vi skulle aflever
+Databaseprogrammering handler om at oprette administrere og udveksle data i softwareapplikationer ved hjælp af databaser det involverer SQL-forespørgsler og brug af programmeringssprog til at arbejde med databaser hvilket er afgørende for mange former for applikationsudvikling
 
 **Hvad jeg har lært**
 * nye ord
