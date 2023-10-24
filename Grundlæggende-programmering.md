@@ -12,7 +12,8 @@
 
 **beskrivelse**
 
-i denne fag havde vi 2 uger hvor vi lavede mange små opgaver og også lavet sammen med læreren og det stor opgave som vi skal aflever 
+Grundlæggende programmering refererer til de mest elementære koncepter og færdigheder inden for softwareudvikling. Det omfatter begreber som variabler, datatyper, løkker, betingelser, funktioner og sekvenser. Grundlæggende programmering lægger fundamentet for at forstå og oprette enkle programmer, hvilket er vigtigt for at komme i gang med at lære mere avancerede programmeringssprog og teknikker. Det er ofte det første skridt for nybegyndere i verdenen af softwareudvikling. 
+
 **Hvad jeg har lært**
 * lært om tilføjere lyd og få den til at virke
 * lært om mere om metoder
