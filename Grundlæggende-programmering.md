@@ -10,7 +10,7 @@
 * Lærlingen kan vælge hensigtsmæssige datatyper til variable og metoder.
 * Lærlingen kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Grundlæggende programmering refererer til de mest elementære koncepter og færdigheder inden for softwareudvikling det omfatter begreber som variabler datatyper løkker betingelser funktioner og sekvenser grundlæggende programmering lægger fundamentet for at forstå og oprette enkle programmer hvilket er vigtigt for at komme i gang med at lære mere avancerede programmeringssprog og teknikker det er ofte det første skridt for nybegyndere i verdenen af softwareudvikling
 
