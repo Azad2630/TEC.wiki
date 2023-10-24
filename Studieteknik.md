@@ -4,7 +4,7 @@
 * Eleven bliver introduceret til informationssøgning, motivation, planlægning, metode, rapportskrivning og formidling
 * Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en erhvervsuddannelse, og omsætte disse til korte foredrag, essays og/eller artikler
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Studieteknik refererer til de strategier metoder og vaner som en person bruger for at lære og huske information mere effektivt det omfatter organisatoriske færdigheder, notetagning tidsstyring og teknikker som at opdele læring i mindre bidder målet med studieteknik er at forbedre forståelse hukommelse og indlæringsevne for at opnå bedre akademiske resultater
 
