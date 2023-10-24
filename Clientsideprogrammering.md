@@ -14,7 +14,7 @@ Lærlingen kan anvende HTML formularer.
 * Lærlingen kan anvende Box modellen.
 Lærlingen kan anvende Box modellen.
 
-**beskrivelse**
+**beskrivelse om faget**
 
 Clientside-programmering henviser til udviklingen af software der kører direkte i en brugerens webbrowser eller klientapplikation dette indebærer normalt brug af webteknologier som HTML CSS og JavaScript til at oprette dynamiske og interaktive brugergrænseflader på klientsiden clientside-programmering giver mulighed for at brugerne kan interagere med indhold og data uden at skulle kontakte en fjernserver for hver handling dette fører til mere responsivt og brugervenligt webdesign samt muligheden for at bygge avancerede webapplikationer og spil
 
