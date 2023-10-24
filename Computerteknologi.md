@@ -7,7 +7,7 @@
 
 **beskrivelse**
 
-i denne fag har vi fået hjemmearbejde i hele ugen vi selv skulle prøve at lave destktop docker og lave hyper-v på vores computer og aflever en video (max 10 min) eller word 
+Computerteknologi dækker over alle tekniske aspekter af computere og deres anvendelser dette omfatter både hardwarekomponenter som processorer hukommelse og lagringsenheder samt software som operativsystemer og applikationer computerteknologi omfatter også netværksinfrastruktur sikkerhed databaser programmering og udvikling af software den spiller en central rolle i dagligdagen forretningsverdenen og videnskaben ved at muliggøre dataanalyse kommunikation og automatisering 
 
 **Hvad jeg har lært**
 * installere hyper v på windos 11 home 
