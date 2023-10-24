@@ -16,7 +16,7 @@ Lærlingen kan anvende Box modellen.
 
 **beskrivelse**
 
-de to første dag snakkede vi om html og css derefter lavede vi opgaver om nogle billeder og lave præcis det samme i html og css som vi skulle aflever på en uge den sidste opgave er at lave et hjemmeside med html og css
+Clientside-programmering henviser til udviklingen af software der kører direkte i en brugerens webbrowser eller klientapplikation dette indebærer normalt brug af webteknologier som HTML CSS og JavaScript til at oprette dynamiske og interaktive brugergrænseflader på klientsiden clientside-programmering giver mulighed for at brugerne kan interagere med indhold og data uden at skulle kontakte en fjernserver for hver handling dette fører til mere responsivt og brugervenligt webdesign samt muligheden for at bygge avancerede webapplikationer og spil
 
 **Hvad jeg har lært**
 * jeg har lært hvordan man skal start 
