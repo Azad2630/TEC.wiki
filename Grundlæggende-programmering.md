@@ -12,7 +12,7 @@
 
 **beskrivelse**
 
-Grundlæggende programmering refererer til de mest elementære koncepter og færdigheder inden for softwareudvikling. Det omfatter begreber som variabler, datatyper, løkker, betingelser, funktioner og sekvenser. Grundlæggende programmering lægger fundamentet for at forstå og oprette enkle programmer, hvilket er vigtigt for at komme i gang med at lære mere avancerede programmeringssprog og teknikker. Det er ofte det første skridt for nybegyndere i verdenen af softwareudvikling. 
+Grundlæggende programmering refererer til de mest elementære koncepter og færdigheder inden for softwareudvikling det omfatter begreber som variabler datatyper løkker betingelser funktioner og sekvenser grundlæggende programmering lægger fundamentet for at forstå og oprette enkle programmer hvilket er vigtigt for at komme i gang med at lære mere avancerede programmeringssprog og teknikker det er ofte det første skridt for nybegyndere i verdenen af softwareudvikling
 
 **Hvad jeg har lært**
 * lært om tilføjere lyd og få den til at virke
