@@ -18,7 +18,7 @@ Clientside-programmering henviser til udviklingen af software der kører direkte
 
 **opgaver**
 
-min opgave https://github.com/Azad2630/TEC/tree/main/html-og-css-main/html%20og%20css
+min opgave https://github.com/Azad2630/TEC/tree/main/Clientsideprogrammering/html-og-css-main/html%20og%20css
 
 vi skal lave det sammen som på billedet
 
