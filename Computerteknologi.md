@@ -14,7 +14,7 @@ Computerteknologi dækker over alle tekniske aspekter af computere og deres anve
 * lært om hyper v setup
 * docker desktop
 
-**final opgave**
+**opgave**
 
 min opgave er en video på 9 min som er gemt på min google driv
 
