@@ -40,7 +40,7 @@ billede 3
 
 ![div 3](https://github.com/Azad2630/TEC/assets/107842920/37f25c9e-3060-43d7-b7e6-a912fcd3195d)
 
-**final opgave**
+**opgave**
 
 min opgave https://github.com/Azad2630/TEC/tree/main/opgave%202
 
