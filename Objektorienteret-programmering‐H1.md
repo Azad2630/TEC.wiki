@@ -17,7 +17,7 @@ Objektorienteret programmering (OOP) er en programmeringsparadigme hvor software
 
 **Hvad jeg har lært**
 * lært om klasser
-* lært om hvordan man kan forbind i en folder
+* lært om OOP
 
 **opgave**
 
