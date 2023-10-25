@@ -16,5 +16,3 @@
 **beskrivelse om faget**
 
 Et netværk er en forbindelse mellem flere computere eller enheder der gør det muligt for dem at dele data og ressourcer som filer printere og internetadgang netværk kan være kabelforbundne (f.eks. Ethernet) eller trådløse (f.eks. Wi-Fi) og muliggør kommunikation og datadeling mellem enheder inden for samme netværk hvilket letter samarbejde og adgang til ressourcer netværk spiller en afgørende rolle i moderne it-infrastruktur og internettet
-
-vi arbejde kun i 2 dage hvor vi sat op netwærk og forbind dem og de sidte 3 dage lavede vi programering fordi der ikke dukkede nogen op
