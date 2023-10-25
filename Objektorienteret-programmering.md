@@ -32,6 +32,6 @@ vi skulle lave et kopi af spotify
 https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/spotify-master
 
 
-**final opgave**
+**opgave**
 
 https://github.com/Azad2630/TEC-H1/tree/main/Objektorienteret%20programmering/Bed-mmelse-case-master
