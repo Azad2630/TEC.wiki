@@ -36,7 +36,7 @@ billede 3
 
 **opgave**
 
-min opgave https://github.com/Azad2630/TEC/tree/main/opgave%202
+min opgave https://github.com/Azad2630/TEC/tree/main/Clientsideprogrammering/opgave%202
 
 vi skal lave det samme som på billede
 ![layout](https://github.com/Azad2630/TEC/assets/107842920/835a5640-1acd-4dec-a72d-e50e1df2148d)
