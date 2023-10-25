@@ -1,18 +1,11 @@
 **målpind**
 * Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.
-Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.
 * Lærlingen kan anvende grundlæggende HTML struktur og semantik.
-Lærlingen kan anvende grundlæggende HTML struktur og semantik.
 * Lærlingen kan anvende CSS selectors.
-Lærlingen kan anvende CSS selectors.
 * Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.
-Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.
 * Lærlingen kan anvende lister, links, billeder samt tabeller.
-Lærlingen kan anvende lister, links, billeder samt tabeller.
 * Lærlingen kan anvende HTML formularer.
-Lærlingen kan anvende HTML formularer.
 * Lærlingen kan anvende Box modellen.
-Lærlingen kan anvende Box modellen.
 
 **beskrivelse om faget**
 
@@ -20,7 +13,8 @@ Clientside-programmering henviser til udviklingen af software der kører direkte
 
 **Hvad jeg har lært**
 * jeg har lært hvordan man skal start 
-* nye ord typer
+* lært box modellen
+* lært grundlæggende HTML struktur
 
 **opgaver**
 
