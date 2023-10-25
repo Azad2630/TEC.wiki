@@ -12,7 +12,7 @@
 Clientside-programmering henviser til udviklingen af software der kører direkte i en brugerens webbrowser eller klientapplikation dette indebærer normalt brug af webteknologier som HTML CSS og JavaScript til at oprette dynamiske og interaktive brugergrænseflader på klientsiden clientside-programmering giver mulighed for at brugerne kan interagere med indhold og data uden at skulle kontakte en fjernserver for hver handling dette fører til mere responsivt og brugervenligt webdesign samt muligheden for at bygge avancerede webapplikationer og spil
 
 **Hvad jeg har lært**
-* jeg har lært hvordan man skal start 
+* lært hvordan man skal start koden
 * lært box modellen
 * lært grundlæggende HTML struktur
 
