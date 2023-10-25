@@ -14,7 +14,7 @@
 Databaseprogrammering handler om at oprette administrere og udveksle data i softwareapplikationer ved hjælp af databaser det involverer SQL-forespørgsler og brug af programmeringssprog til at arbejde med databaser hvilket er afgørende for mange former for applikationsudvikling
 
 **Hvad jeg har lært**
-* nye ord
+* lært nye elementer
 * lært om database
 * lært om hvordan man kan skrive det hele i en query
 
