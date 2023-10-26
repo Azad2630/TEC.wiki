@@ -13,7 +13,6 @@ Clientside-programmering henviser til udviklingen af software der kører direkte
 
 **Hvad jeg har lært**
 * lært hvordan man skal start koden
-* lært box modellen
 * lært grundlæggende HTML struktur
 
 **opgaver**
