@@ -12,7 +12,10 @@ Eleven kan designe en responsiv client-site i html & CSS, hvorpå eleven kan imp
 
 
 ## **Hvad jeg har lært**
-
+* lært om javascript
+* lært om arrays
+* lært javascript functions
+* lært om html og css
 
 ## **opgaver**
 
