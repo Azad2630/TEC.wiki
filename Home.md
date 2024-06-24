@@ -15,5 +15,5 @@
 * [H2‐Objektorienteret programmering](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90Objektorienteret-programmering)
 * [H2‐Serveradministration og sikkerhed](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90Serveradministration-og-sikkerhed)
 * [H2‐Serverteknologi](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90Serverteknologi)
-* [H2-Clientsideprogrammering](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90Clientsideprogrammering)
+* [H2‐SQL Server](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90SQL-Server)
 
