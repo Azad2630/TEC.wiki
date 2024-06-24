@@ -7,8 +7,8 @@
 * Ved annullering overtager næste kunde det igangværende bestillingsnummer.
 * Bestillingsnummer tælles op med 1 hver gang en bestilling går igennem – og næste bestillingsnummer ligger klar til næste kunde på browseren.
 
-## **beskrivelse om faget**
-
+## **kort beskrivelse om faget**
+Eleven kan designe en responsiv client-site i html & CSS, hvorpå eleven kan implementere og demonstrere anvendelsen af grundlæggende javascript, herunder anvendelsen af arrays, løkker, funktioner og objekter så der skabes funktionalitet på hjemmesiden. Eleven skal derudover demonstrere evnen til at kommunikere med en backend web service
 
 
 ## **Hvad jeg har lært**
