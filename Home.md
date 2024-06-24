@@ -9,7 +9,7 @@
 * [Studieteknik‐H1](https://github.com/Azad2630/TEC-H1/wiki/Studieteknik%E2%80%90H1)
 
  # H2
-*
+* [H2-Clientsideprogrammering](https://github.com/Azad2630/TEC/wiki/H2%E2%80%90Clientsideprogrammering)
 *
 *
 *
