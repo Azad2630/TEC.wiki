@@ -7,3 +7,11 @@
 * [Netwærk‐H1](https://github.com/Azad2630/TEC-H1/wiki/Netw%C3%A6rk%E2%80%90H1)
 * [Objektorienteret programmering‐H1](https://github.com/Azad2630/TEC-H1/wiki/Objektorienteret-programmering%E2%80%90H1)
 * [Studieteknik‐H1](https://github.com/Azad2630/TEC-H1/wiki/Studieteknik%E2%80%90H1)
+
+*
+*
+*
+*
+*
+*
+
